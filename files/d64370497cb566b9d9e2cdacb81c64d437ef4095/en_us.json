@@ -1,0 +1,6 @@
+{
+  "gui.comment_under_title_cant_resolve": "If you are unable to resolve the problem by reading logs, create an issue at $CONFIG.text.support_name$.",
+  "gui.comment_under_title_pls_report": "If you want to report the problem or need help, create an issue at $CONFIG.text.support_name$.",
+  "gui.upload_all_finished_button": "Copy a message with links to the files and the mod list changes (recommended for contacting support)",
+  "gui.upload_all_button": "Upload all files and copy a message with links to the files and the mod list changes (recommended for contacting support)"
+}

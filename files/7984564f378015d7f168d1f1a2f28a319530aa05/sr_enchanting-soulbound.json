@@ -1,0 +1,4 @@
+{
+  "_comment": "enabled: if true, enchanted items are kept in the player\u0027s inventory on death. Items with Curse of Vanishing are destroyed. Items with Curse of Binding are dropped normally.",
+  "enabled": false
+}

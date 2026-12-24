@@ -1,0 +1,9 @@
+#Enable built-in localized dialogue examples. Disabling also hides them from use.
+enableDefaultDialogues = false
+#Write rule-trigger and packet diagnostics to latest.log.
+debugLogging = false
+#Distance at which two mobs can start a conversation.
+# Default: 6.0
+# Range: 1.0 ~ 32.0
+conversationDistance = 6.0
+playMobSounds = true

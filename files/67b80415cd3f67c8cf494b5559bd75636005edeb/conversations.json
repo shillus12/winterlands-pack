@@ -1,0 +1,7271 @@
+[
+  {
+    "id": "wl_villager_minecraft_villager_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:villager",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.025,
+    "cooldownTicks": 1200,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The bakery sold out of gingerbread again.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Only a few more days until the Winter Feast!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Who keeps hanging mistletoe over the well?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I hid the presents in the barn. Don\u0027t tell.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Mind the icicles by the chapel door.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fresh cocoa at the market, if you\u0027re cold.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A sailor says Marines landed up the coast.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "They say a Devil Fruit grew on the old apple tree.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Pirates were seen near the shore. Lock up the hens.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My cousin swears he saw a Sea King off the docks.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Bells sound brighter in the cold, don\u0027t they?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I knitted three scarves. All of them crooked.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The carolers sound better this year.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Keep your boots dry or you\u0027ll catch a chill.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Someone ate the cookies I left out for the Winter Elf.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "If you hear chains and bells at night, run.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The News Coo brought another pile of wanted posters.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Trade\u0027s slow in winter, but the cider is good.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_villager_minecraft_villager_night",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:villager",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "NIGHT",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Lock your doors. Things wander in the snow at night.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The lanterns are lit. Stay close to them.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I heard scratching on the roof again...",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The stars look frozen tonight.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Go inside, traveler. The night isn\u0027t kind here.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Sleep well. The feast starts at dawn.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_villager_minecraft_villager_snow",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:villager",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "SNOW",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Snow again! The children will be thrilled.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Shovel duty again... my back hates winter.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Catch a snowflake on your tongue. It\u0027s tradition.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The pass will be buried by morning.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Perfect weather for sledding down the hill.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_villager_minecraft_villager_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:villager",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Ow! What did I ever do to you?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Help! Golem! Anyone!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "That\u0027s going on the naughty list!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Stop it! I have a family!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_villager_decor",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "minecraft:villager",
+    "listener": "minecraft:villager",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Are the decorations up in the square yet?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Almost. We ran out of ribbon.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Use the red wool. Nobody will notice.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_villager_bounty",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "minecraft:villager",
+    "listener": "minecraft:villager",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Did you see the new bounty posters at the docks?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Some pirate worth millions of berries.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Better him chasing treasure than us.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_villager_chimney",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "minecraft:villager",
+    "listener": "minecraft:villager",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Is your chimney fixed for the holidays?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Mostly. It only smokes a little.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "So... a lot.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_villager_feast",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "minecraft:villager",
+    "listener": "minecraft:villager",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "What are you making for the feast?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Pie. Same as every year.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Good. Never change.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_villager_ship",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "minecraft:villager",
+    "listener": "minecraft:villager",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Have you seen the Marine ship in the bay?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Aye. Big as a mountain.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Let\u0027s hope they\u0027re only passing through.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_villager_cold",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "minecraft:villager",
+    "listener": "minecraft:villager",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Cold enough for you?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "My nose froze an hour ago.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_trader_minecraft_wandering_trader_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:wandering_trader",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Wares from beyond the Red Line! Fair prices!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My llamas hate the snow more than I do.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Rare goods, cold hands. Buy something warm?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I traded with a Skypiean once. Strange folk.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Found any Devil Fruits on your travels? I pay well.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Long road, short daylight. Winter is a merchant\u0027s curse.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_trader_minecraft_wandering_trader_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:wandering_trader",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hey! Merchants are neutral!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My llamas will spit on you for that!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_merchant_supplementaries_red_merchant_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "supplementaries:red_merchant",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Bombs! Fresh bombs! Don\u0027t drop them.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Everything explodes eventually. Buy now!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Step right up! Bombs, rope and bad decisions!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_merchant_supplementaries_red_merchant_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "supplementaries:red_merchant",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Careful! My pockets are full of bombs!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_pillager_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:pillager",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Smells like a village. Smells like loot.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The captain says we raid at dawn.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "These crossbows don\u0027t mind the cold.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Who left the banner in the snow?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Emeralds, emeralds, emeralds...",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_pillager_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "minecraft:pillager",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "There! Don\u0027t let it get away!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fire at will!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You picked the wrong patrol!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the banner!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_pillager_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:pillager",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Agh! Cover me!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ll pay for that!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_supplementaries_plunderer_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "supplementaries:plunderer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Smells like a village. Smells like loot.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The captain says we raid at dawn.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "These crossbows don\u0027t mind the cold.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Who left the banner in the snow?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Emeralds, emeralds, emeralds...",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_supplementaries_plunderer_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "supplementaries:plunderer",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "There! Don\u0027t let it get away!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fire at will!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You picked the wrong patrol!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the banner!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_supplementaries_plunderer_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "supplementaries:plunderer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Agh! Cover me!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ll pay for that!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_vindicator_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:vindicator",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My axe needs sharpening.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Where\u0027s the next village?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Quiet. I\u0027m listening for doors.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_vindicator_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "minecraft:vindicator",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Stand still and take it!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My axe is hungry!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "No running from me!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_vindicator_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:vindicator",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hah! Is that all?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Grr! You\u0027ll regret that!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_evoker_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:evoker",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The fangs answer only to me.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Bring me more emeralds... and more vexes.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The mansion grows colder every year.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_evoker_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "minecraft:evoker",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Rise, fangs!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your magic is nothing next to mine!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Vexes, find them!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_evoker_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:evoker",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You dare strike an evoker?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_illusioner_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:illusioner",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Which one of me is real?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Mirrors lie. So do I.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_illusioner_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "minecraft:illusioner",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Look closer. Am I even here?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Try to hit the right one!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_illager_minecraft_illusioner_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:illusioner",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Lucky guess.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_witch_minecraft_witch_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:witch",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Eye of spider, wing of bat... where\u0027s my cauldron?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hehehe... the potions are brewing nicely.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A pinch of snow makes everything fizz.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Mistletoe brew. Three drops and you\u0027ll fall in love.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_witch_minecraft_witch_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "minecraft:witch",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Have a taste of this!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hold still, I need a test subject!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Splash!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_witch_minecraft_witch_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:witch",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Ow! I\u0027ll turn you into a toad!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Oof... where\u0027s my healing potion?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_witch_alexscaves_licowitch_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "alexscaves:licowitch",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Sweet as sugar, sour as revenge.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My licorice never goes stale.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Who ate my gumdrop door?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_witch_alexscaves_licowitch_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "alexscaves:licowitch",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You\u0027d make a lovely candy!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A spell of sticky sugar for you!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_witch_alexscaves_licowitch_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "alexscaves:licowitch",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You cracked my candy cane!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_minecraft_piglin_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:piglin",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Gold. Gold. Where is the gold?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Shiny... I want it.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "No gold armor? Then no friends.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hot down here. Just how I like it.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_minecraft_piglin_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "minecraft:piglin",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "No gold, no mercy!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Thief! You stole from the bastion!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_minecraft_piglin_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:piglin",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Grrah! Thief!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ll pay in gold for that!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_minecraft_piglin_brute_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "minecraft:piglin_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Nobody gets past me.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The bastion stands.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_minecraft_piglin_brute_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "minecraft:piglin_brute",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The bastion stands! You fall!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Out of my halls!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_minecraft_piglin_brute_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "minecraft:piglin_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hrrng! Weak!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_eternalnether_piglin_hunter_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "eternalnether:piglin_hunter",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The hunt never ends in the Nether.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fresh tracks in the ash...",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_eternalnether_piglin_hunter_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "eternalnether:piglin_hunter",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Prey spotted!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Don\u0027t let it escape!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_eternalnether_piglin_hunter_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "eternalnether:piglin_hunter",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Wounded... but still hunting!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_eternalnether_piglin_prisoner_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "eternalnether:piglin_prisoner",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Please... get me out of here.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "They took my gold and my freedom.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Is that... daylight? No. Just fire.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_piglin_eternalnether_piglin_prisoner_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "eternalnether:piglin_prisoner",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "I\u0027m already a prisoner! Why hit me?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_grunt_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:marine_grunt",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "All quiet on patrol. Too quiet.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Orders from HQ: watch the coast for pirate flags.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Justice doesn\u0027t take holidays. Not even in winter.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Another stack of wanted posters came by News Coo.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I joined the Marines to protect people like these.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My Den Den Mushi keeps falling asleep.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The New World can\u0027t be colder than this.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Rumor says a Warlord was spotted near Marineford.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Keep your rifle dry. Snow jams the hammer.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I hear the Vice Admiral can punch through a ship\u0027s hull.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_grunt_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:marine_grunt",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Halt! In the name of the Marines!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027re under arrest, pirate!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For Justice! Charge!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Surround them! Don\u0027t let them reach the sea!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your bounty ends here!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The seastone cuffs are waiting for you!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_grunt_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:marine_grunt",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Medic! Man down!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hold the line!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Ugh... call for backup!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Not while I wear this coat!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_brute_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:marine_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "All quiet on patrol. Too quiet.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Orders from HQ: watch the coast for pirate flags.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Justice doesn\u0027t take holidays. Not even in winter.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Another stack of wanted posters came by News Coo.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I joined the Marines to protect people like these.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My Den Den Mushi keeps falling asleep.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The New World can\u0027t be colder than this.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Rumor says a Warlord was spotted near Marineford.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Keep your rifle dry. Snow jams the hammer.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I hear the Vice Admiral can punch through a ship\u0027s hull.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_brute_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:marine_brute",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Halt! In the name of the Marines!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027re under arrest, pirate!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For Justice! Charge!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Surround them! Don\u0027t let them reach the sea!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your bounty ends here!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The seastone cuffs are waiting for you!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_brute_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:marine_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Medic! Man down!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hold the line!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Ugh... call for backup!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Not while I wear this coat!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_sniper_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:marine_sniper",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "All quiet on patrol. Too quiet.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Orders from HQ: watch the coast for pirate flags.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Justice doesn\u0027t take holidays. Not even in winter.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Another stack of wanted posters came by News Coo.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I joined the Marines to protect people like these.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My Den Den Mushi keeps falling asleep.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The New World can\u0027t be colder than this.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Rumor says a Warlord was spotted near Marineford.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Keep your rifle dry. Snow jams the hammer.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I hear the Vice Admiral can punch through a ship\u0027s hull.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_sniper_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:marine_sniper",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Halt! In the name of the Marines!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027re under arrest, pirate!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For Justice! Charge!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Surround them! Don\u0027t let them reach the sea!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your bounty ends here!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The seastone cuffs are waiting for you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Target in sight. Firing!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Stay still, pirate. This won\u0027t take long.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_sniper_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:marine_sniper",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Medic! Man down!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hold the line!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Ugh... call for backup!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Not while I wear this coat!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_captain_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:marine_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Discipline wins wars, not luck.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Report every sail on the horizon to me.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "HQ wants results, not excuses.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "This coat carries the weight of Justice.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027ve chased pirates from East Blue to the Grand Line.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_captain_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:marine_captain",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You\u0027ll answer to the World Government!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Stand back, men. I\u0027ll handle this one.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your voyage ends today.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Haki or not, you\u0027re coming with me!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_captain_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:marine_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Not bad... for a criminal.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Is that all you\u0027ve got?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_vice_admiral_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:marine_vice_admiral",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Discipline wins wars, not luck.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Report every sail on the horizon to me.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "HQ wants results, not excuses.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "This coat carries the weight of Justice.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027ve chased pirates from East Blue to the Grand Line.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A Buster Call isn\u0027t a threat. It\u0027s a promise.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Admirals expect perfection. So do I.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_vice_admiral_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:marine_vice_admiral",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You\u0027ll answer to the World Government!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Stand back, men. I\u0027ll handle this one.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your voyage ends today.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Haki or not, you\u0027re coming with me!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ve earned the attention of a Vice Admiral.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_vice_admiral_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:marine_vice_admiral",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Not bad... for a criminal.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Is that all you\u0027ve got?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_trader_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:marine_trader",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Official Marine supplies. Berries only.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Pirates pay double. If they dare.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fresh rations straight from HQ.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_marine_trader_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:marine_trader",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Assaulting a Marine supplier? Bold.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_pacifista_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:pacifista",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "...Scanning area.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "...Systems nominal. Awaiting orders.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "...Bounty database updated.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_pacifista_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:pacifista",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "...Target confirmed. Engaging.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "...Wanted criminal identified.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "...Charging beam.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_marine_mineminenomi_pacifista_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:pacifista",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "...Damage detected. Continuing.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_marine_patrol",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "mineminenomi:marine_grunt",
+    "listener": "mineminenomi:marine_grunt",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Any sign of pirates?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Just snow and seagulls.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Stay sharp anyway.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_marine_bounty",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "mineminenomi:marine_grunt",
+    "listener": "mineminenomi:marine_grunt",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Did you see the new bounties?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Half of them look like kids.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Kids with Devil Fruits. Even worse.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_marine_shift",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "mineminenomi:marine_grunt",
+    "listener": "mineminenomi:marine_brute",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "When does our shift end?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "When the Captain says so.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_grunt_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:pirate_grunt",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Yo-ho! Who\u0027s got the grog?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The Grand Line\u0027s calling, and I\u0027m answering!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Captain says there\u0027s treasure buried near here.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027d trade my left boot for a Devil Fruit.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Freedom tastes like salt and cold wind.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Don\u0027t touch my wanted poster. I\u0027m proud of it.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "One day we\u0027ll make it to the New World.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Marines? Bah! Let \u0027em come.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My bounty went up again! Fifty thousand berries!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Somebody pass the meat!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The cold\u0027s a fine excuse for more rum.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The great treasure is real, I tell ya!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_grunt_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:pirate_grunt",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Get \u0027em, lads!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your treasure\u0027s ours now!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Raise the Jolly Roger!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Ha! You\u0027ll make a fine prize!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Nobody stands in our captain\u0027s way!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Want your gold back? Come and take it!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_grunt_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:pirate_grunt",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Argh! That stings!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Ye scallywag!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027ll feed you to the Sea Kings!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Cap\u0027n! We\u0027ve got trouble!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_brute_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:pirate_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Yo-ho! Who\u0027s got the grog?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The Grand Line\u0027s calling, and I\u0027m answering!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Captain says there\u0027s treasure buried near here.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027d trade my left boot for a Devil Fruit.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Freedom tastes like salt and cold wind.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Don\u0027t touch my wanted poster. I\u0027m proud of it.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "One day we\u0027ll make it to the New World.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Marines? Bah! Let \u0027em come.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My bounty went up again! Fifty thousand berries!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Somebody pass the meat!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The cold\u0027s a fine excuse for more rum.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The great treasure is real, I tell ya!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_brute_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:pirate_brute",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Get \u0027em, lads!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your treasure\u0027s ours now!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Raise the Jolly Roger!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Ha! You\u0027ll make a fine prize!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Nobody stands in our captain\u0027s way!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Want your gold back? Come and take it!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_brute_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:pirate_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Argh! That stings!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Ye scallywag!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027ll feed you to the Sea Kings!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Cap\u0027n! We\u0027ve got trouble!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_captain_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:pirate_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My crew follows me through any storm.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The sea has no mercy for cowards.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Every scar on me has a story and a bounty.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My flag will fly over the New World one day.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A real captain never abandons his crew.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_captain_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:pirate_captain",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You picked a fight with the wrong crew!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your head will raise my bounty!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Crew! Show them what pirates are made of!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Feel the strength of a real captain!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_captain_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:pirate_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Heh... you\u0027ve got guts.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "That\u0027ll cost you dearly!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_notorious_captain_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:pirate_notorious_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My crew follows me through any storm.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The sea has no mercy for cowards.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Every scar on me has a story and a bounty.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My flag will fly over the New World one day.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A real captain never abandons his crew.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My bounty makes Marines tremble.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Even the Emperors know my name.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_notorious_captain_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:pirate_notorious_captain",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You picked a fight with the wrong crew!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your head will raise my bounty!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Crew! Show them what pirates are made of!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Feel the strength of a real captain!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_notorious_captain_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:pirate_notorious_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Heh... you\u0027ve got guts.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "That\u0027ll cost you dearly!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_trader_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:pirate_trader",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Plundered goods. No questions asked.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Everything here fell off a ship. Honest.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Berries or treasure, I take both.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_pirate_mineminenomi_pirate_trader_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:pirate_trader",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Oi! Customers don\u0027t stab the shopkeeper!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_pirate_share",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "mineminenomi:pirate_grunt",
+    "listener": "mineminenomi:pirate_grunt",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Think the captain will share the treasure?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Ha! Maybe the map.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_pirate_seaking",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "mineminenomi:pirate_grunt",
+    "listener": "mineminenomi:pirate_brute",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Heard a Sea King swallowed a whole galleon.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "Then we sail faster.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Or bring a bigger cannon.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_meet_pirate_ice",
+    "enabled": true,
+    "trigger": "MEET",
+    "speaker": "mineminenomi:pirate_grunt",
+    "listener": "mineminenomi:pirate_grunt",
+    "distance": 6.0,
+    "chance": 0.03,
+    "cooldownTicks": 2400,
+    "priority": 4,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "When do we set sail?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "B",
+        "text": "When the ice lets us.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Then we wait. And drink.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_grunt_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:bandit_grunt",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Mountain bandits don\u0027t pay tolls. We take them.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Pirates think they own the sea. We own the hills.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Quiet... travelers coming.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "This cave\u0027s warmer than any tavern.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027d rob a Marine if they weren\u0027t so stubborn.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_grunt_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:bandit_grunt",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hand over your valuables!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Nobody leaves the mountain without paying!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Get \u0027em, boys!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your wallet or your life!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_grunt_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:bandit_grunt",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Agh! Fall back!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ll regret that, traveler!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_brute_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:bandit_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Mountain bandits don\u0027t pay tolls. We take them.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Pirates think they own the sea. We own the hills.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Quiet... travelers coming.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "This cave\u0027s warmer than any tavern.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027d rob a Marine if they weren\u0027t so stubborn.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_brute_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:bandit_brute",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hand over your valuables!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Nobody leaves the mountain without paying!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Get \u0027em, boys!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your wallet or your life!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_brute_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:bandit_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Agh! Fall back!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ll regret that, traveler!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_sniper_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:bandit_sniper",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Mountain bandits don\u0027t pay tolls. We take them.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Pirates think they own the sea. We own the hills.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Quiet... travelers coming.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "This cave\u0027s warmer than any tavern.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027d rob a Marine if they weren\u0027t so stubborn.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_sniper_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:bandit_sniper",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hand over your valuables!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Nobody leaves the mountain without paying!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Get \u0027em, boys!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your wallet or your life!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_sniper_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:bandit_sniper",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Agh! Fall back!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ll regret that, traveler!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_captain_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:bandit_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Mountain bandits don\u0027t pay tolls. We take them.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Pirates think they own the sea. We own the hills.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Quiet... travelers coming.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "This cave\u0027s warmer than any tavern.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027d rob a Marine if they weren\u0027t so stubborn.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "These hills are my kingdom.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_captain_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:bandit_captain",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hand over your valuables!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Nobody leaves the mountain without paying!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Get \u0027em, boys!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your wallet or your life!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_bandit_mineminenomi_bandit_captain_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:bandit_captain",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Agh! Fall back!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ll regret that, traveler!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_higuma_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:higuma",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "I\u0027m the king of these mountains.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A bandit\u0027s word is worth nothing. Remember that.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_higuma_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:higuma",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Bandits answer to no one!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "I\u0027ve got a bounty too, you know!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_higuma_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:higuma",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You\u0027ll pay for that, brat!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_swordsman_trainer_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:swordsman_trainer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "A blade is only as sharp as the will behind it.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Three thousand swings before breakfast. Start now.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Train until your blade can cut iron.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Steel can\u0027t cut what your spirit can\u0027t.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_black_leg_trainer_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:black_leg_trainer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "A cook\u0027s hands are for cooking. Fight with your legs.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Never waste food. Ever.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Kicks, not punches. Your hands feed people.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_brawler_trainer_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:brawler_trainer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Fists first, questions later!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Muscle is earned one punch at a time.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Punch the snowman. Harder.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_doctor_trainer_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:doctor_trainer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "No illness is impossible to cure.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Rest, eat, and stop picking fights with Sea Kings.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A doctor heals anyone. Even pirates.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_sniper_trainer_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:sniper_trainer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Breathe out, then shoot.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A good sniper is never seen.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Wind\u0027s from the north. Adjust your aim.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_art_of_weather_trainer_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:art_of_weather_trainer",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Read the sky and the sea will listen.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Snow at noon, thunder by dusk. Trust me.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Storms are just weather with ambition.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_skypiean_civilian_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:skypiean_civilian",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Welcome to the sky! Mind the clouds, they\u0027re slippery.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Have you tried cloud-baked bread?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Down below they call this place a legend.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You walked on real soil? Amazing!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_skypiean_trader_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:skypiean_trader",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Dials! Flame dials, breath dials, all fresh!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Cloud-woven goods, light as air.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Prices are in extol, but I\u0027ll take berries.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_barkeeper_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:barkeeper",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "What\u0027ll it be? Rum, grog, or milk?",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Pirates and Marines drink here. Just not together.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Start a fight and you\u0027re out. I mean it.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hot cider\u0027s on the house tonight.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_celestial_dragon_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:celestial_dragon",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hmph. The air down here smells of commoners.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Do not look at me, peasant.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fetch my bubble helmet. This air is filthy.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Kneel when I pass, or my guards will make you.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_op_mineminenomi_celestial_dragon_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:celestial_dragon",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "How DARE you strike me?!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "An Admiral will hear of this!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_morgan_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:morgan",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Salute when I pass!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "On this base, I am the law.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_morgan_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:morgan",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My axe decides who\u0027s guilty!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Defy me and you defy the Marines!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_morgan_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:morgan",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You dare raise a hand to a Captain?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_alvida_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:alvida",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My skin is flawless, as always.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Polish my mace. It must shine.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_alvida_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:alvida",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My iron mace will flatten you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "How dare you look at me like that!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_alvida_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:alvida",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You scratched my beautiful face!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_alvida2_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:alvida2",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My skin is flawless, as always.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Polish my mace. It must shine.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_alvida2_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:alvida2",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My iron mace will flatten you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "How dare you look at me like that!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_alvida2_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:alvida2",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You scratched my beautiful face!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_buggy_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:buggy",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Everyone loves the circus. Everyone!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Where did my left hand wander off to?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_buggy_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:buggy",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Prepare for the flashiest defeat of your life!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The circus has come for you!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_buggy_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:buggy",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Don\u0027t you dare say anything about my face!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Owww! Somebody get my other half!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_cabaji_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:cabaji",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Acrobatics and swordplay, the perfect pair.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_cabaji_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:cabaji",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Behold the acrobatics of the circus!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Try to keep up with my unicycle!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_cabaji_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:cabaji",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "A lucky cut, nothing more.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_kuro_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:kuro",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Everything is going according to plan.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "A butler sees everything.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_kuro_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:kuro",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You won\u0027t even see me move.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Years of planning, and you think you can ruin it?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_kuro_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:kuro",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You\u0027ve scratched my glasses. Unforgivable.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_jango_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:jango",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Moonwalk practice. Every day.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Never let anyone see your eyes.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_jango_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:jango",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Watch the ring closely... now sleep!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your eyes are getting heavy...",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_jango_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:jango",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hey! Not the sunglasses!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_sham_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:sham",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Meow... I\u0027m bored.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_sham_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:sham",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Cat claws, ready!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The brothers strike!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_sham_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:sham",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hiss!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_buchi_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:buchi",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hungry. Always hungry.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_buchi_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:buchi",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Cat Cat Stomp!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Here comes the big one!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_buchi_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:buchi",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Mrrrow! That hurt!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_don_krieg_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:don_krieg",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Fifty ships... and they\u0027ll all be mine again.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Strength is the only law.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_don_krieg_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:don_krieg",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "I am the strongest in East Blue!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Victory goes to whoever fights dirtiest!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_don_krieg_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:don_krieg",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My armor can\u0027t be broken!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_gin_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:gin",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "I owe a debt I can never repay.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Orders are orders.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_gin_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:gin",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Forgive me. I have no choice.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My tonfas don\u0027t miss.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_gin_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:gin",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "...Not bad.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_pearl_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:pearl",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My iron walls never fall.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_pearl_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:pearl",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Nobody gets past my shields!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Try breaking through this!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_pearl_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:pearl",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My shield... got hit?!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_arlong_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:arlong",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "No human can match a fishman.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "This village pays tribute. Every month.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_arlong_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:arlong",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Fight me in the water, if you dare!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your strength means nothing here, human!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_arlong_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:arlong",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You\u0027ll regret that, human!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_chew_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:chew",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea is my home. The land is just a toll.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_chew_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:chew",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Water Gun, take aim!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Swim if you can!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_chew_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:chew",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hmph. A scratch.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_kuroobi_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:kuroobi",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Discipline. Breath. Strike.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fishman Karate takes a lifetime.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_kuroobi_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:kuroobi",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Feel the sea in my fists!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Fishman Karate!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_kuroobi_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:kuroobi",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Good strike. My turn.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr0_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:mr0",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Baroque Works runs on secrecy.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The desert keeps every secret.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr0_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:mr0",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Sand swallows everything. Even you.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your strength dries up out here.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr0_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:mr0",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hmph. Interesting.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr1_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:mr1",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "I don\u0027t cut for fun. I cut for pay.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr1_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:mr1",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My whole body is a blade.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Steel can\u0027t touch me.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr1_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:mr1",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "...You found a gap.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr3_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:mr3",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Art takes time... and lots of wax.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Genius is never appreciated.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr3_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:mr3",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My wax is harder than steel!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Hold still for your sculpture!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr3_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:mr3",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My hair is melting!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr5_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:mr5",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Don\u0027t make me sneeze.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr5_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:mr5",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Everything I touch explodes. Including you.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Want a bomb? Here!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_mr5_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:mr5",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Explosions don\u0027t hurt me. That did.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_miss_valentine_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "mineminenomi:miss_valentine",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Light as a feather, for now.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Umbrella weather!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_miss_valentine_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "mineminenomi:miss_valentine",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Ten thousand kilos, coming down on you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Watch the sky!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_boss_mineminenomi_miss_valentine_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "mineminenomi:miss_valentine",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Ow! You ruined my umbrella!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_japanese_light_guard_crossbow_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "asedojapan:japanese_light_guard_crossbow",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Honor before life.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Halt. State your business.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The blossoms freeze, but my blade does not.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The shogun\u0027s land is watched day and night.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_japanese_light_guard_crossbow_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "asedojapan:japanese_light_guard_crossbow",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Draw your sword!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Intruder! Face me!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your dishonor ends here!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_japanese_light_guard_crossbow_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "asedojapan:japanese_light_guard_crossbow",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "A scratch. Nothing more.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_japanese_light_guard_sword_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "asedojapan:japanese_light_guard_sword",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Honor before life.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Halt. State your business.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The blossoms freeze, but my blade does not.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The shogun\u0027s land is watched day and night.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_japanese_light_guard_sword_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "asedojapan:japanese_light_guard_sword",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Draw your sword!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Intruder! Face me!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your dishonor ends here!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_japanese_light_guard_sword_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "asedojapan:japanese_light_guard_sword",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "A scratch. Nothing more.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_o_yoroi_guard_crossbow_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "asedojapan:o_yoroi_guard_crossbow",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Honor before life.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Halt. State your business.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The blossoms freeze, but my blade does not.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The shogun\u0027s land is watched day and night.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_o_yoroi_guard_crossbow_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "asedojapan:o_yoroi_guard_crossbow",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Draw your sword!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Intruder! Face me!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your dishonor ends here!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_o_yoroi_guard_crossbow_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "asedojapan:o_yoroi_guard_crossbow",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "A scratch. Nothing more.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_o_yoroi_guard_sword_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "asedojapan:o_yoroi_guard_sword",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Honor before life.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Halt. State your business.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The blossoms freeze, but my blade does not.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The shogun\u0027s land is watched day and night.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_o_yoroi_guard_sword_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "asedojapan:o_yoroi_guard_sword",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Draw your sword!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Intruder! Face me!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your dishonor ends here!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_samurai_asedojapan_o_yoroi_guard_sword_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "asedojapan:o_yoroi_guard_sword",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "A scratch. Nothing more.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "alexscaves:deep_one",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "alexscaves:deep_one",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "alexscaves:deep_one",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_knight_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "alexscaves:deep_one_knight",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_knight_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "alexscaves:deep_one_knight",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_knight_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "alexscaves:deep_one_knight",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "cataclysm:deepling",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "cataclysm:deepling",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "cataclysm:deepling",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_angler_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "cataclysm:deepling_angler",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_angler_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "cataclysm:deepling_angler",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_angler_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "cataclysm:deepling_angler",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_brute_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "cataclysm:deepling_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_brute_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "cataclysm:deepling_brute",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_brute_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "cataclysm:deepling_brute",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_mage_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "alexscaves:deep_one_mage",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The abyss speaks through me.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_mage_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "alexscaves:deep_one_mage",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Drown in darkness!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_alexscaves_deep_one_mage_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "alexscaves:deep_one_mage",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_priest_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "cataclysm:deepling_priest",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The abyss speaks through me.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_priest_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "cataclysm:deepling_priest",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Drown in darkness!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_priest_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "cataclysm:deepling_priest",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_warlock_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "cataclysm:deepling_warlock",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The surface is so dry... and so loud.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The deep remembers everything.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The tide whispers your name.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Land-walkers always take from the sea.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The abyss speaks through me.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_warlock_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "cataclysm:deepling_warlock",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The sea claims you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Into the depths with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "For the deep!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Drown in darkness!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_fishfolk_cataclysm_deepling_warlock_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "cataclysm:deepling_warlock",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "That stings like salt in a wound!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_alexscaves_underzealot_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "alexscaves:underzealot",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Darkness is a gift.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "We dig closer to the Watchers every day.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Shh... the dark is listening.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_alexscaves_underzealot_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "alexscaves:underzealot",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Into the dark you go!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "No light will save you!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_alexscaves_underzealot_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "alexscaves:underzealot",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The dark will heal me...",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_born_in_chaos_v1_missioner_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "born_in_chaos_v1:missioner",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Repent, wanderer. Chaos is coming.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Do you hear the bells? They toll for you.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_born_in_chaos_v1_missioner_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "born_in_chaos_v1:missioner",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Embrace the chaos!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your soul belongs to the void!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_born_in_chaos_v1_missioner_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "born_in_chaos_v1:missioner",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Pain is only a lesson.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_born_in_chaos_v1_missionary_raider_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "born_in_chaos_v1:missionary_raider",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Repent, wanderer. Chaos is coming.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Do you hear the bells? They toll for you.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_born_in_chaos_v1_missionary_raider_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "born_in_chaos_v1:missionary_raider",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Embrace the chaos!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Your soul belongs to the void!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_cult_born_in_chaos_v1_missionary_raider_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "born_in_chaos_v1:missionary_raider",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Pain is only a lesson.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_krampus_born_in_chaos_v1_krampus_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "born_in_chaos_v1:krampus",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Naughty, naughty... I keep a list too.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Bells on my chains, coal in my sack.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "The good ones get gifts. The rest get me.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_krampus_born_in_chaos_v1_krampus_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "born_in_chaos_v1:krampus",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Into the sack with you!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "You\u0027ve been very naughty this year!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "No one escapes Krampusnacht!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_krampus_born_in_chaos_v1_krampus_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "born_in_chaos_v1:krampus",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Hah! That only makes me angrier!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_krampus_born_in_chaos_v1_krampus_henchman_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "born_in_chaos_v1:krampus_henchman",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The master is collecting tonight.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_krampus_born_in_chaos_v1_krampus_henchman_chase",
+    "enabled": true,
+    "trigger": "CHASE",
+    "speaker": "born_in_chaos_v1:krampus_henchman",
+    "listener": "*",
+    "distance": 16.0,
+    "chance": 0.3,
+    "cooldownTicks": 300,
+    "priority": 6,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "The master wants you in the sack!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Naughty one spotted!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_krampus_born_in_chaos_v1_krampus_henchman_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "born_in_chaos_v1:krampus_henchman",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Ow! The master will hear of this!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_ginger_alexscaves_gingerbread_man_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "alexscaves:gingerbread_man",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Run, run, as fast as you can!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Smells like frosting in here!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Don\u0027t eat me! I\u0027m decorative!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My gumdrop buttons are fastened tight.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Is it warm in here, or am I baking?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_ginger_alexscaves_gingerbread_man_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "alexscaves:gingerbread_man",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My arm! It crumbled!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Not the icing!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_ginger_seasonsgreetings_gingerbread_man_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "seasonsgreetings:gingerbread_man",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Run, run, as fast as you can!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Smells like frosting in here!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Don\u0027t eat me! I\u0027m decorative!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My gumdrop buttons are fastened tight.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Is it warm in here, or am I baking?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_ginger_seasonsgreetings_gingerbread_man_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "seasonsgreetings:gingerbread_man",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My arm! It crumbled!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Not the icing!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_ginger_snowyspirit_gingerbread_golem_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "snowyspirit:gingerbread_golem",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Run, run, as fast as you can!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Smells like frosting in here!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Don\u0027t eat me! I\u0027m decorative!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "My gumdrop buttons are fastened tight.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Is it warm in here, or am I baking?",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_ginger_snowyspirit_gingerbread_golem_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "snowyspirit:gingerbread_golem",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "My arm! It crumbled!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Not the icing!",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_misc_undergarden_stoneborn_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "undergarden:stoneborn",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "Surface-dweller... you are far from your sky.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Stone remembers. Stone endures.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Trade, then leave. This place does not welcome strangers.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_misc_undergarden_stoneborn_hurt",
+    "enabled": true,
+    "trigger": "HURT",
+    "speaker": "undergarden:stoneborn",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.4,
+    "cooldownTicks": 160,
+    "priority": 7,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "You strike stone. Stone strikes back.",
+        "speed": "MEDIUM"
+      }
+    ]
+  },
+  {
+    "id": "wl_misc_railways_conductor_idle",
+    "enabled": true,
+    "trigger": "IDLE",
+    "speaker": "railways:conductor",
+    "listener": "*",
+    "distance": 6.0,
+    "chance": 0.035,
+    "cooldownTicks": 900,
+    "priority": 5,
+    "displayRange": 20.0,
+    "throughWalls": "FADED",
+    "sound": "AUTO",
+    "phase": "ANY",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "All aboard! Next stop: the snowy north!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Tickets, please!",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Mind the gap. It\u0027s full of snow.",
+        "speed": "MEDIUM"
+      },
+      {
+        "speaker": "A",
+        "text": "Running late again...",
+        "speed": "MEDIUM"
+      }
+    ]
+  }
+]

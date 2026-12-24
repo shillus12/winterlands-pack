@@ -1,0 +1,14 @@
+# Default: 24.0
+# Range: 4.0 ~ 96.0
+textDistance = 24.0
+# Default: 6
+# Range: 1 ~ 24
+maxVisibleMobs = 6
+#Base scale; collision-box scaling is still applied.
+# Default: 1.0
+# Range: 0.25 ~ 4.0
+textScale = 1.0
+#Overall typewriter/fade speed. 2.0 is twice as fast.
+# Default: 1.0
+# Range: 0.25 ~ 4.0
+animationSpeed = 1.0

@@ -1,0 +1,21 @@
+{
+  "_comment": "allowed_items: items that CAN receive Mending. denied_items: items that CANNOT receive Mending (wins over everything else). allow_all_modded_damageable: if true, every non-vanilla damageable item is allowed automatically without being listed in allowed_items. Use denied_items to veto specific modded items when this is true.",
+  "allow_all_modded_damageable": true,
+  "allowed_items": [
+    "minecraft:elytra",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_leggings",
+    "minecraft:netherite_boots",
+    "minecraft:netherite_sword",
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_hoe",
+    "minecraft:mace",
+    "minecraft:fishing_rod",
+    "minecraft:shield",
+    "minecraft:shears"
+  ],
+  "denied_items": []
+}

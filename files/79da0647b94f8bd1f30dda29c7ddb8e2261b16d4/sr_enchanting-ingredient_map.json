@@ -1,0 +1,349 @@
+{
+  "_comment": "Each entry needs: enchantment (full id), one of ingredient_item or ingredient_tag, qty (flat ingredient count), min_xp (player level gate), min_bookshelves (bookshelf gate), and optionally apply_diamond_cost (set true on vanilla entries so diamond/netherite gear pays double qty; leave false or omit for modded entries).",
+  "entries": [
+    {
+      "enchantment": "minecraft:mending",
+      "ingredient_item": "minecraft:dragon_breath",
+      "qty": 1,
+      "min_xp": 30,
+      "min_bookshelves": 20,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:unbreaking",
+      "ingredient_item": "minecraft:obsidian",
+      "qty": 3,
+      "min_xp": 10,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:vanishing_curse",
+      "ingredient_item": "minecraft:rotten_flesh",
+      "qty": 8,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:aqua_affinity",
+      "ingredient_item": "minecraft:prismarine_shard",
+      "qty": 6,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:blast_protection",
+      "ingredient_item": "minecraft:gunpowder",
+      "qty": 4,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:binding_curse",
+      "ingredient_item": "minecraft:vine",
+      "qty": 8,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:depth_strider",
+      "ingredient_item": "minecraft:nautilus_shell",
+      "qty": 1,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:feather_falling",
+      "ingredient_item": "minecraft:feather",
+      "qty": 12,
+      "min_xp": 5,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:fire_protection",
+      "ingredient_item": "minecraft:magma_cream",
+      "qty": 4,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:frost_walker",
+      "ingredient_item": "minecraft:blue_ice",
+      "qty": 4,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:projectile_protection",
+      "ingredient_item": "minecraft:ender_pearl",
+      "qty": 2,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:protection",
+      "ingredient_item": "minecraft:crying_obsidian",
+      "qty": 3,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:respiration",
+      "ingredient_item": "minecraft:pufferfish",
+      "qty": 4,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:soul_speed",
+      "ingredient_item": "minecraft:bone",
+      "qty": 15,
+      "min_xp": 30,
+      "min_bookshelves": 15,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:swift_sneak",
+      "ingredient_item": "minecraft:echo_shard",
+      "qty": 3,
+      "min_xp": 30,
+      "min_bookshelves": 15,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:thorns",
+      "ingredient_item": "minecraft:cactus",
+      "qty": 12,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:bane_of_arthropods",
+      "ingredient_item": "minecraft:fermented_spider_eye",
+      "qty": 5,
+      "min_xp": 5,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:breach",
+      "ingredient_item": "minecraft:sculk_catalyst",
+      "qty": 4,
+      "min_xp": 20,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:density",
+      "ingredient_item": "minecraft:pointed_dripstone",
+      "qty": 8,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:efficiency",
+      "ingredient_item": "minecraft:gold_ingot",
+      "qty": 6,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:fire_aspect",
+      "ingredient_item": "minecraft:flint_and_steel",
+      "qty": 1,
+      "min_xp": 5,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:impaling",
+      "ingredient_item": "minecraft:prismarine_crystals",
+      "qty": 5,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:knockback",
+      "ingredient_item": "minecraft:slime_ball",
+      "qty": 3,
+      "min_xp": 5,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:looting",
+      "ingredient_item": "minecraft:experience_bottle",
+      "qty": 5,
+      "min_xp": 30,
+      "min_bookshelves": 15,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:lunge",
+      "ingredient_item": "minecraft:rabbit_foot",
+      "qty": 4,
+      "min_xp": 5,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:sharpness",
+      "ingredient_item": "minecraft:blaze_powder",
+      "qty": 8,
+      "min_xp": 15,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:smite",
+      "ingredient_item": "minecraft:ghast_tear",
+      "qty": 3,
+      "min_xp": 15,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:sweeping_edge",
+      "ingredient_item": "minecraft:breeze_rod",
+      "qty": 2,
+      "min_xp": 5,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:wind_burst",
+      "ingredient_item": "minecraft:wind_charge",
+      "qty": 4,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:channeling",
+      "ingredient_item": "minecraft:copper_ingot",
+      "qty": 12,
+      "min_xp": 30,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:flame",
+      "ingredient_item": "minecraft:torchflower",
+      "qty": 1,
+      "min_xp": 5,
+      "min_bookshelves": 4,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:infinity",
+      "ingredient_tag": "sr_enchanting:music_discs",
+      "qty": 1,
+      "min_xp": 30,
+      "min_bookshelves": 20,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:loyalty",
+      "ingredient_item": "minecraft:compass",
+      "qty": 3,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:multishot",
+      "ingredient_item": "minecraft:flint",
+      "qty": 12,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:piercing",
+      "ingredient_item": "minecraft:amethyst_shard",
+      "qty": 5,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:power",
+      "ingredient_item": "minecraft:blaze_powder",
+      "qty": 8,
+      "min_xp": 15,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:punch",
+      "ingredient_item": "minecraft:slime_ball",
+      "qty": 3,
+      "min_xp": 5,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:quick_charge",
+      "ingredient_item": "minecraft:redstone",
+      "qty": 12,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:riptide",
+      "ingredient_item": "minecraft:tube_coral_block",
+      "qty": 4,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:fortune",
+      "ingredient_item": "minecraft:emerald",
+      "qty": 12,
+      "min_xp": 30,
+      "min_bookshelves": 20,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:luck_of_the_sea",
+      "ingredient_item": "minecraft:rabbit_foot",
+      "qty": 4,
+      "min_xp": 15,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:lure",
+      "ingredient_item": "minecraft:string",
+      "qty": 8,
+      "min_xp": 10,
+      "min_bookshelves": 5,
+      "apply_diamond_cost": true
+    },
+    {
+      "enchantment": "minecraft:silk_touch",
+      "ingredient_item": "minecraft:honeycomb",
+      "qty": 12,
+      "min_xp": 20,
+      "min_bookshelves": 10,
+      "apply_diamond_cost": true
+    }
+  ]
+}

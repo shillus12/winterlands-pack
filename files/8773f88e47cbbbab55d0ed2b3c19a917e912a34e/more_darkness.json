@@ -1,0 +1,12 @@
+{
+  "enableMod": false,
+  "darkOverworld": true,
+  "darkNether": false,
+  "darkEnd": false,
+  "moonPhaseEffect": true,
+  "minimumMoonBrightness": 0.05,
+  "caveDarkness": 0.0,
+  "eyeAdaptation": true,
+  "darkerWater": false,
+  "disableWithShaders": true
+}

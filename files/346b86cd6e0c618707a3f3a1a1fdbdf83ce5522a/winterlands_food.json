@@ -1,0 +1,63 @@
+{
+    "mod_priorities": [
+        "expandeddelight",
+        "culturaldelights",
+        "farmersdelight",
+        "snowyspirit",
+        "create",
+        "merrymaking",
+        "seasonsgreetings",
+        "createfood",
+        "farmers_delight_christmas_editio",
+        "hybrid_delights",
+        "vegandelight",
+        "mcwholidays",
+        "christmas_culinary_decorations"
+    ],
+    "priority_overrides": {
+        "winterlands:unify/salt": "expandeddelight",
+        "winterlands:unify/cinnamon": "expandeddelight",
+        "winterlands:unify/marshmallow": "culturaldelights",
+        "winterlands:unify/chocolate_bar": "create",
+        "winterlands:unify/butter": "culturaldelights",
+        "winterlands:unify/candy_cane": "snowyspirit",
+        "winterlands:unify/eggnog": "snowyspirit",
+        "winterlands:unify/hot_cocoa": "farmersdelight",
+        "winterlands:unify/gingerbread_cookie": "snowyspirit",
+        "winterlands:unify/sugar_cookie": "expandeddelight",
+        "winterlands:unify/fruitcake": "merrymaking",
+        "winterlands:unify/wreath": "merrymaking"
+    },
+    "stone_variants": [
+        "stone",
+        "andesite",
+        "deepslate",
+        "diorite",
+        "granite",
+        "netherrack",
+        "end_stone"
+    ],
+    "tags": [
+        "winterlands:unify/salt",
+        "winterlands:unify/cinnamon",
+        "winterlands:unify/marshmallow",
+        "winterlands:unify/chocolate_bar",
+        "winterlands:unify/butter",
+        "winterlands:unify/candy_cane",
+        "winterlands:unify/eggnog",
+        "winterlands:unify/hot_cocoa",
+        "winterlands:unify/gingerbread_cookie",
+        "winterlands:unify/sugar_cookie",
+        "winterlands:unify/fruitcake",
+        "winterlands:unify/wreath"
+    ],
+    "ignored_tags": [],
+    "ignored_items": [],
+    "ignored_recipe_types": [
+        "cucumber:shaped_tag"
+    ],
+    "ignored_recipe_ids": [],
+    "recipe_viewer_hiding": true,
+    "loot_unification": true,
+    "ignored_loot_tables": []
+}
