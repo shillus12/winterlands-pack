@@ -1,0 +1,139 @@
+{
+  "custom_tags": {
+    "c:nuggets/netherite": [
+      "netherex:netherite_nugget"
+    ],
+    "winterlands:unify/salt": [
+      "expandeddelight:salt",
+      "createfood:salt",
+      "culturaldelights:salt",
+      "hybrid_delights:salt",
+      "vegandelight:salt"
+    ],
+    "winterlands:unify/cinnamon": [
+      "expandeddelight:cinnamon",
+      "culturaldelights:cinnamon",
+      "farmers_delight_christmas_editio:cinnamon"
+    ],
+    "winterlands:unify/marshmallow": [
+      "culturaldelights:marshmallow",
+      "createfood:marshmallow",
+      "farmers_delight_christmas_editio:marshmallow"
+    ],
+    "winterlands:unify/chocolate_bar": [
+      "create:bar_of_chocolate",
+      "seasonsgreetings:chocolate"
+    ],
+    "winterlands:unify/butter": [
+      "culturaldelights:butter",
+      "createfood:butter"
+    ],
+    "winterlands:unify/candy_cane": [
+      "snowyspirit:candy_cane",
+      "merrymaking:candy_cane",
+      "mcwholidays:candy_cane",
+      "farmers_delight_christmas_editio:candy_cane",
+      "christmas_culinary_decorations:candycane"
+    ],
+    "winterlands:unify/eggnog": [
+      "snowyspirit:eggnog",
+      "seasonsgreetings:eggnog",
+      "farmers_delight_christmas_editio:eggnog"
+    ],
+    "winterlands:unify/hot_cocoa": [
+      "farmersdelight:hot_cocoa",
+      "merrymaking:hot_cocoa",
+      "seasonsgreetings:hot_cocoa"
+    ],
+    "winterlands:unify/gingerbread_cookie": [
+      "snowyspirit:gingerbread_cookie",
+      "merrymaking:gingerbread_cookie",
+      "seasonsgreetings:gingerbread_cookie"
+    ],
+    "winterlands:unify/sugar_cookie": [
+      "expandeddelight:sugar_cookie",
+      "farmers_delight_christmas_editio:sugar_cookie"
+    ],
+    "winterlands:unify/fruitcake": [
+      "merrymaking:fruitcake",
+      "seasonsgreetings:fruitcake"
+    ],
+    "winterlands:unify/wreath": [
+      "merrymaking:christmas_wreath",
+      "snowyspirit:wreath",
+      "seasonsgreetings:wreath"
+    ],
+    "winterlands:unify/dough": [
+      "farmersdelight:wheat_dough",
+      "create:dough"
+    ],
+    "winterlands:unify/cheese_slice": [
+      "expandeddelight:cheese_slice",
+      "createfood:cheese_slice",
+      "trailandtales_delight:cheese_slice"
+    ],
+    "winterlands:unify/bread_slice": [
+      "moredelight:bread_slice",
+      "createfood:bread_slice",
+      "eggdelight:bread_slice"
+    ],
+    "winterlands:unify/squid": [
+      "minersdelight:squid",
+      "culturaldelights:squid"
+    ],
+    "winterlands:unify/glow_squid": [
+      "minersdelight:glow_squid",
+      "culturaldelights:glow_squid"
+    ],
+    "winterlands:unify/baked_squid": [
+      "minersdelight:baked_squid",
+      "culturaldelights:cooked_squid"
+    ],
+    "winterlands:unify/tentacles": [
+      "minersdelight:tentacles",
+      "oceansdelight:tentacles"
+    ],
+    "winterlands:unify/raw_calamari": [
+      "rusticdelight:calamari",
+      "culturaldelights:raw_calamari"
+    ],
+    "winterlands:unify/cooked_calamari": [
+      "rusticdelight:cooked_calamari",
+      "culturaldelights:cooked_calamari"
+    ],
+    "winterlands:unify/calamari_roll": [
+      "rusticdelight:calamari_roll",
+      "culturaldelights:calamari_roll"
+    ],
+    "winterlands:unify/lemon": [
+      "fruitsdelight:lemon",
+      "culturaldelights:lemon"
+    ],
+    "winterlands:unify/tofu": [
+      "culturaldelights:tofu",
+      "vegandelight:tofu"
+    ],
+    "winterlands:unify/cooking_oil": [
+      "rusticdelight:cooking_oil",
+      "culturaldelights:cooking_oil"
+    ],
+    "winterlands:unify/vinegar": [
+      "createfood:vinegar_bottle",
+      "culturaldelights:vinegar"
+    ],
+    "winterlands:unify/boiled_egg": [
+      "mynethersdelight:boiled_egg",
+      "createfood:boiled_egg",
+      "eggdelight:boiled_egg"
+    ],
+    "winterlands:unify/berry_jam": [
+      "createfood:berry_jam_bottle",
+      "brewinandchewin:sweet_berry_jam"
+    ]
+  },
+  "tag_substitutions": {},
+  "item_tag_inheritance_mode": "DENY",
+  "item_tag_inheritance": {},
+  "block_tag_inheritance_mode": "ALLOW",
+  "block_tag_inheritance": {}
+}
