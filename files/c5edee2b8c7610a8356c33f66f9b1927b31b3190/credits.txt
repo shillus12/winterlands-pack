@@ -1,0 +1,7 @@
+KrillCraft menu
+
+Krill icon: Twemoji by Twitter and contributors, CC BY 4.0 (creativecommons.org/licenses/by/4.0), background added.
+Logo font: Silkscreen by Jason Kottke (Silkscreen Project Authors), SIL Open Font License.
+Backgrounds: screenshots taken in Minecraft with the Hybrid Aquatic mod.
+Buttons: made from Minecraft's own textures.
+Based on the Winterlands modpack by Zacklack Media.

@@ -1,2 +1,0 @@
-# How close (in blocks) you must walk to land before the atlas draws it. The map is drawn in 16x16 squares.
-16
