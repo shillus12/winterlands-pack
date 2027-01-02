@@ -1029,22 +1029,6 @@ chunk_rebuild_scheduler = "culling"
 				urchin_spike = true
 				wall_watcher = true
 
-			[light_sources.settings.entities.aquamirae]
-				abyssal_scyphoid = true
-				anglerfish = true
-				eel = true
-				captain_cornelia = true
-				golden_moth = true
-				maw = true
-				maze_mother = true
-				maze_rose = true
-				scuttler = true
-				shellback = true
-				spinefish = true
-				terrible_chakram = true
-				tortured_soul = true
-				abyssal_shard = true
-
 			[light_sources.settings.entities.netherexp]
 				antidote = true
 				apparition = true
